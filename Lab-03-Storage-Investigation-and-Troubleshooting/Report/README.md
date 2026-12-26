@@ -2,7 +2,7 @@
 
 ![Category](https://img.shields.io/badge/Category-Windows%20%2F%20Storage%20%26%20Troubleshooting-blue)
 ![Date](https://img.shields.io/badge/Date%20Completed-December%202026-brightgreen)
-![Tool](https://img.shields.io/badge/Tools-Windows%20Settings%20%2F%20Disk%20Management-orange)
+![Tool](https://img.shields.io/badge/Tools-Windows%20Settings%20%2F%20File%20Explorer%20%2F%20Disk%20Management-orange)
 
 ## 📌 1. Objective
 
@@ -41,6 +41,8 @@ The main purpose of this practical was to learn how to investigate a computer ru
 | **Approx. Used** | 88% |
 | **Approx. Free** | 12% |
 
+See Figures 1 and 2 for the Windows storage overview and C: drive properties.
+
 ### Storage Category Breakdown
 
 The three largest storage categories identified were:
@@ -50,6 +52,8 @@ The three largest storage categories identified were:
 | **Installed Apps** | 96.3 GB |
 | **System & Reserved** | 49.5 GB |
 | **Temporary Files** | 33.4 GB |
+
+See Figure 3 for the storage category breakdown.
 
 ### Temporary Files Investigation
 
@@ -64,6 +68,8 @@ The three largest storage categories identified were:
 | Windows Error Reports and Feedback Diagnostics | 6.25 MB |
 | DirectX Shader Cache | 4.38 MB |
 
+See Figure 4 for the temporary files breakdown.
+
 ### Downloads Folder Investigation
 
 The three largest files identified were operating system ISO images intended for future VirtualBox home labs.
@@ -76,6 +82,8 @@ The three largest files identified were operating system ISO images intended for
 | **Total** | **16.49 GB** |
 
 I decided not to remove these files because they will be useful for future virtual machine and IT home lab exercises.
+
+See Figure 5 for the Downloads folder storage review.
 
 ### Storage Cleanup
 
@@ -90,10 +98,14 @@ The following temporary file categories were selected for cleanup:
 
 The Downloads folder and Recycle Bin were excluded to avoid removing potentially useful or unwanted-to-delete files.
 
+See Figure 6 for the selected cleanup categories.
+
 | Storage Measurement | Available Space |
 | :--- | :--- |
 | **Before Cleanup** | 28.4 GB (rounded) |
 | **After Cleanup** | 28.6 GB (rounded) |
+
+See Figure 7 for the completed cleanup and updated storage availability.
 
 ### Installed Applications Investigation
 
@@ -109,6 +121,8 @@ The five largest applications identified were:
 | **Combined Total** | **17.42 GB** |
 
 An interesting finding was that these five applications accounted for only 17.42 GB of the 96.3 GB reported under Installed Apps. This indicated that considerable storage was being used by other applications and components not included in the five largest entries.
+
+See Figure 8 for the installed applications storage review.
 
 ### Disk Management & Partition Investigation
 
@@ -133,13 +147,15 @@ An interesting finding was that these five applications accounted for only 17.42
 
 The EFI System Partition stores boot files used by UEFI firmware to locate and launch Windows Boot Manager. It is separate from the main Windows partition, allowing the system to access its startup files independently of the Windows file system.
 
+See Figure 9 for the Disk Management overview and partition layout.
+
 ## 🔍 5. Troubleshooting / Analysis
 
 During this practical, I investigated which areas of the computer were consuming the most storage and identified potential opportunities for safe cleanup.
 
 The Downloads folder contained 30 GB of data, including 16.49 GB of operating system ISO files. Rather than deleting these files, I decided to retain them because they will be required for future VirtualBox home labs.
 
-I also identified temporary file categories that could be safely selected for cleanup while excluding Downloads and the Recycle Bin.
+I also identified temporary file categories that could be selected for cleanup while excluding Downloads and the Recycle Bin.
 
 Following the cleanup, Windows reported an increase in available storage from 28.4 GB to 28.6 GB (rounded).
 
@@ -147,48 +163,31 @@ Disk Management provided further insight into how the physical disk was organise
 
 This helped me understand that physical disk capacity is not necessarily the same as the capacity of the main Windows partition, as other partitions and unallocated space also contribute to the overall disk layout.
 
-## 💡 6. Skills and Key Learning
-
-* Investigating Windows storage capacity and disk utilisation.
-* Identifying storage-heavy categories using Windows Settings.
-* Reviewing temporary files and assessing safe cleanup opportunities.
-* Performing Windows storage cleanup and verifying the outcome.
-* Investigating installed applications and their storage requirements.
-* Distinguishing physical disks from partitions.
-* Identifying EFI System and Windows Recovery partitions.
-* Recognising NTFS as a Windows file system.
-* Understanding the relationship between boot files and Windows startup.
-* Identifying unallocated disk space.
-* Comparing partition capacities against total physical disk capacity.
-
-## 📸 7. Screenshots
+## 📸 6. Screenshots
 
 ### Figure 1 – Windows storage overview
-![Windows storage overview](../screenshots/01_storage_overview.png)
+![Windows storage overview](../Screenshots/01_storage_overview.png)
 
-### Figure 2 – Windows storage category breakdown
-![Windows storage category breakdown](../screenshots/02_storage_breakdown.png)
+### Figure 2 – Windows C: drive properties
+![Windows C drive properties](../Screenshots/09_windows_c_drive_properties.png)
 
-### Figure 3 – Storage category details
-![Storage category details](../screenshots/03_storage_category_details.png)
+### Figure 3 – Windows storage category breakdown
+![Windows storage category breakdown](../Screenshots/02_storage_category_details.png)
 
 ### Figure 4 – Temporary files breakdown
-![Temporary files breakdown](../screenshots/04_temporary_files_breakdown.png)
+![Temporary files breakdown](../Screenshots/03_temporary_files_breakdown.png)
 
 ### Figure 5 – Downloads folder storage review
-![Downloads folder storage review](../screenshots/05_downloads_storage_review.png)
+![Downloads folder storage review](../Screenshots/04_downloads_storage_review.png)
 
 ### Figure 6 – Temporary files cleanup selection
-![Temporary files cleanup selection](../screenshots/06_temporary_files_cleanup_selection.png)
+![Temporary files cleanup selection](../Screenshots/05_temporary_files_cleanup_selection.png)
 
 ### Figure 7 – Temporary files cleanup completed
-![Temporary files cleanup completed](../screenshots/07_temporary_files_cleanup_complete.png)
+![Temporary files cleanup completed](../Screenshots/06_temporary_files_cleanup_complete.png)
 
 ### Figure 8 – Installed applications storage review
-![Installed applications storage review](../screenshots/08_installed_apps_storage_review.png)
+![Installed applications storage review](../Screenshots/07_installed_apps_storage_review.png)
 
-### Figure 9 – Installed application size details
-![Installed application size details](../screenshots/09_installed_apps_size_details.png)
-
-### Figure 10 – Disk Management and partition overview
-![Disk Management and partition overview](../screenshots/10_disk_management_overview.png)
+### Figure 9 – Disk Management overview
+![Disk Management overview](../Screenshots/08_disk_management_overview.png)
